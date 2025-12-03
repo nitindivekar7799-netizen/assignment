@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                <circle cx="35" cy="13" r="13" fill="#0066FF"/>
+                <circle cx="20" cy="30" r="18" fill="#00D4FF"/>
+            </svg>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 19l-7-7 7-7m5 14l-7-7 7-7"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="8" y1="6" x2="21" y2="6"/>
+                    <line x1="8" y1="12" x2="21" y2="12"/>
+                    <line x1="8" y1="18" x2="21" y2="18"/>
+                    <line x1="3" y1="6" x2="3.01" y2="6" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="3" y1="12" x2="3.01" y2="12" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="3" y1="18" x2="3.01" y2="18" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M12 1v6m0 6v6M5.6 5.6l4.2 4.2m4.2 4.2l4.2 4.2M1 12h6m6 0h6M5.6 18.4l4.2-4.2m4.2-4.2l4.2-4.2"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="1" x2="12" y2="23"/>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="16" x2="12" y2="12"/>
+                    <line x1="12" y1="8" x2="12.01" y2="8" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <button class="menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+            <div class="top-bar-right">
+                <button class="icon-btn help-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+                    </svg>
+                </button>
+                <button class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                    </svg>
+                </button>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <div class="user-role">Admin</div>
+                        <div class="user-name">janhavi</div>
+                    </div>
+                    <div class="user-avatar">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Campaign Header -->
+        <div class="campaign-header">
+            <div>
+                <h1>Campaign</h1>
+                <p class="subtitle">Automate your customer journey with pre build recepies</p>
+            </div>
+            <div class="header-actions">
+                <button class="view-btn active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="3" y="3" width="5" height="5"/>
+                        <rect x="12" y="3" width="5" height="5"/>
+                        <rect x="3" y="12" width="5" height="5"/>
+                        <rect x="12" y="12" width="5" height="5"/>
+                    </svg>
+                </button>
+                <button class="view-btn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="3" y="4" width="14" height="2"/>
+                        <rect x="3" y="9" width="14" height="2"/>
+                        <rect x="3" y="14" width="14" height="2"/>
+                    </svg>
+                </button>
+                <button class="icon-btn help-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+                    </svg>
+                </button>
+                <button class="btn-primary">Create Campaign</button>
+            </div>
+        </div>
+
+        <!-- Tabs, Search and Filter -->
+        <div class="tabs-search-container">
+            <div class="tabs">
+                <button class="tab active">All Campaigns</button>
+                <button class="tab">Activity log</button>
+            </div>
+            <div class="search-filter">
+                <div class="search-box">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M12.9 14.32a8 8 0 1 1 1.41-1.41l5.35 5.33-1.42 1.42-5.33-5.34zM8 14A6 6 0 1 0 8 2a6 6 0 0 0 0 12z"/>
+                    </svg>
+                    <input type="text" placeholder="Search">
+                </div>
+                <button class="filter-btn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M10 18h4v-2h-4v2zM3 6v2h18V6H3zm3 7h12v-2H6v2z"/>
+                    </svg>
+                    Filter
+                </button>
+            </div>
+        </div>
+
+        <!-- Campaign Table -->
+        <div class="campaign-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Campaign Name</th>
+                        <th>Message</th>
+                        <th>Recipient's Source</th>
+                        <th>No. of Recepients</th>
+                        <th>Status</th>
+                        <th>Created On</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Hey there, This is Soham from ...</td>
+                        <td>SaaS</td>
+                        <td>2</td>
+                        <td><span class="status-badge approval-pending">Approval pending</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Hello {csv.FIRSTNAME}, Thank...</td>
+                        <td>SaaS</td>
+                        <td>4</td>
+                        <td><span class="status-badge draft">Draft</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Hey there, This is Soham from ...</td>
+                        <td>SaaS</td>
+                        <td>2</td>
+                        <td><span class="status-badge scheduled">Scheduled</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Hello {csv.FIRSTNAME}, Thank...</td>
+                        <td>SaaS</td>
+                        <td>2</td>
+                        <td><span class="status-badge aborted">Aborted</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Conversation flows</td>
+                        <td>SaaS</td>
+                        <td>2</td>
+                        <td><span class="status-badge ongoing">Ongoing</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="campaign-name">
+                                <div class="campaign-icon blue">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                        <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="campaign-title">Help enter guided convers...</div>
+                                    <div class="campaign-meta">SMS | Broadcast | Edited Jul 11, 2023</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="message-cell">Hello {csv.FIRSTNAME}, Thank...</td>
+                        <td>SaaS</td>
+                        <td>2</td>
+                        <td><span class="status-badge aborted">Aborted</span></td>
+                        <td>02 Jan 2024</td>
+                        <td>
+                            <button class="menu-btn-sm" onclick="toggleMenu(this)">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                    <circle cx="10" cy="4" r="2"/>
+                                    <circle cx="10" cy="10" r="2"/>
+                                    <circle cx="10" cy="16" r="2"/>
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination-container">
+            <div class="pagination">
+                <button class="pagination-btn" id="prevBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"/>
+                    </svg>
+                </button>
+                <button class="pagination-number active">1</button>
+                <button class="pagination-number">2</button>
+                <button class="pagination-number">3</button>
+                <button class="pagination-number">4</button>
+                <button class="pagination-number">5</button>
+                <button class="pagination-number">6</button>
+                <span class="pagination-dots">...</span>
+                <button class="pagination-number">20</button>
+                <button class="pagination-btn" id="nextBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="items-per-page">
+                <select id="itemsPerPage">
+                    <option value="5" selected>5 / page</option>
+                    <option value="10">10 / page</option>
+                    <option value="20">20 / page</option>
+                    <option value="50">50 / page</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Context Menu -->
+    <div class="context-menu" id="contextMenu">
+        <button class="context-menu-item">Rerun campaign</button>
+        <button class="context-menu-item">View details</button>
+        <button class="context-menu-item">Edit</button>
+        <button class="context-menu-item delete">Delete</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Calendar</title>
+    <link rel="stylesheet" href="calendar-styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+                <circle cx="35" cy="13" r="13" fill="#0066FF"/>
+                <circle cx="20" cy="30" r="18" fill="#00D4FF"/>
+            </svg>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 19l-7-7 7-7m5 14l-7-7 7-7"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="8" y1="6" x2="21" y2="6"/>
+                    <line x1="8" y1="12" x2="21" y2="12"/>
+                    <line x1="8" y1="18" x2="21" y2="18"/>
+                    <line x1="3" y1="6" x2="3.01" y2="6" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="3" y1="12" x2="3.01" y2="12" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="3" y1="18" x2="3.01" y2="18" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M12 1v6m0 6v6M5.6 5.6l4.2 4.2m4.2 4.2l4.2 4.2M1 12h6m6 0h6M5.6 18.4l4.2-4.2m4.2-4.2l4.2-4.2"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="1" x2="12" y2="23"/>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <polyline points="10 9 9 9 8 9"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="16" x2="12" y2="12"/>
+                    <line x1="12" y1="8" x2="12.01" y2="8" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <button class="menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+            <div class="top-bar-right">
+                <button class="icon-btn help-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+                    </svg>
+                </button>
+                <button class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                    </svg>
+                </button>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <div class="user-role">Admin</div>
+                        <div class="user-name">janhavi</div>
+                    </div>
+                    <div class="user-avatar">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Campaign Header -->
+        <div class="campaign-header">
+            <div>
+                <h1>Campaign</h1>
+                <p class="subtitle">Automate your customer journey with pre build recepies</p>
+            </div>
+            <div class="header-actions">
+                <button class="view-btn" onclick="window.location.href='index.html'">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="3" y="3" width="5" height="5"/>
+                        <rect x="12" y="3" width="5" height="5"/>
+                        <rect x="3" y="12" width="5" height="5"/>
+                        <rect x="12" y="12" width="5" height="5"/>
+                    </svg>
+                </button>
+                <button class="view-btn active">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="3" y="4" width="18" height="4" rx="1"/>
+                        <rect x="3" y="10" width="18" height="4" rx="1"/>
+                        <rect x="3" y="16" width="18" height="4" rx="1"/>
+                    </svg>
+                </button>
+                <button class="icon-btn help-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+                    </svg>
+                </button>
+                <button class="btn-primary">Create Campaign</button>
+            </div>
+        </div>
+
+        <!-- Calendar View -->
+        <div class="calendar-view">
+            <div class="calendar-header">
+                <h2>July 2024</h2>
+                <div class="calendar-controls">
+                    <div class="view-tabs">
+                        <button class="view-tab active">Month</button>
+                        <button class="view-tab">Week</button>
+                        <button class="view-tab">Day</button>
+                    </div>
+                    <div class="nav-arrows">
+                        <button class="arrow-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"/>
+                            </svg>
+                        </button>
+                        <button class="arrow-btn">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="calendar-day-header">Sun</div>
+                <div class="calendar-day-header">Mon</div>
+                <div class="calendar-day-header">Tue</div>
+                <div class="calendar-day-header">Wed</div>
+                <div class="calendar-day-header">Thu</div>
+                <div class="calendar-day-header">Fri</div>
+                <div class="calendar-day-header">Sat</div>
+
+                <!-- Week 1 -->
+                <div class="calendar-cell other-month">
+                    <div class="date-number">30</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">1</div>
+                    <div class="event event-orange" onclick="showEventDetail('Exclusive Offers and News')">
+                        <span class="event-dot"></span>
+                        Exclusive Offers and News
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">2</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">3</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">4</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">5</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">6</div>
+                </div>
+
+                <!-- Week 2 -->
+                <div class="calendar-cell">
+                    <div class="date-number">7</div>
+                    <div class="event event-pink" onclick="showEventDetail('Special Offers')">
+                        <span class="event-dot"></span>
+                        Special Offers
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">8</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">9</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">10</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">11</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">12</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">13</div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="calendar-cell">
+                    <div class="date-number">14</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">15</div>
+                    <div class="event event-blue" onclick="showEventDetail('Lead generation')">
+                        <span class="event-dot"></span>
+                        9:30p Lead generation...
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">16</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">17</div>
+                    <div class="event event-blue" onclick="showEventDetail('Black friday sales')">
+                        <span class="event-dot"></span>
+                        4p Black friday sales up...
+                    </div>
+                    <div class="event event-blue" onclick="showEventDetail('Sales Surge')">
+                        <span class="event-dot"></span>
+                        8p Sales Surge
+                    </div>
+                    <div class="event event-blue" onclick="showEventDetail('Lead connection')">
+                        <span class="event-dot"></span>
+                        11p Lead connection for...
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">18</div>
+                    <div class="event event-green" onclick="showEventDetail('Exclusive Offers')">
+                        <span class="event-dot"></span>
+                        1:30a Exclusive Offers...
+                    </div>
+                    <div class="event event-green" onclick="showEventDetail('New drive')">
+                        <span class="event-dot"></span>
+                        5:30p New drive for new...
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">19</div>
+                    <div class="event event-orange" onclick="showEventDetail('Birthday Party')">
+                        <span class="event-dot"></span>
+                        12:30p Birthday Party...
+                    </div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">20</div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="calendar-cell">
+                    <div class="date-number">21</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">22</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">23</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">24</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">25</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">26</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">27</div>
+                </div>
+
+                <!-- Week 5 -->
+                <div class="calendar-cell">
+                    <div class="date-number">28</div>
+                </div>
+                <div class="calendar-cell today">
+                    <div class="date-number">29</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">30</div>
+                </div>
+                <div class="calendar-cell">
+                    <div class="date-number">31</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">1</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">2</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">3</div>
+                </div>
+
+                <!-- Week 6 -->
+                <div class="calendar-cell other-month">
+                    <div class="date-number">4</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">5</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">6</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">7</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">8</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">9</div>
+                </div>
+                <div class="calendar-cell other-month">
+                    <div class="date-number">10</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Event Detail Modal -->
+    <div class="event-modal" id="eventModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeEventModal()">×</button>
+            <div class="modal-header">
+                <span class="modal-status">Ongoing</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                    </svg>
+                </div>
+                <h3>Exclusive Offers and News</h3>
+                <p class="modal-meta">SMS | Broadcast | Edited Jul 11, 2023</p>
+                <div class="modal-image">
+                    <div class="placeholder-image">Meeting Image</div>
+                </div>
+                <div class="modal-message">
+                    <p>Hey {!Lead.FirstName}!</p>
+                    <p>Thank you for signing in with SMS-Magic. You have been added to our subscription list and now be among the first new arrivals, big events and special offers. 🎉</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="calendar-script.js"></script>
+</body>
+</html>
